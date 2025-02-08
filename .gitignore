@@ -28,7 +28,6 @@ build/
 *.log
 
 # IDE and Editor files
-.vscode/
 .idea/
 *.swp
 *~
@@ -47,6 +46,6 @@ build/
 Thumbs.db
 
 # VSCode
-.vscode/
 /node_modules/
 /package.json/frontend/dist/
+config.bat

@@ -5,8 +5,8 @@
     "packages/*"
   ],
   "scripts": {
-    "start:frontend": "bun run --cwd packages/frontend dev",
-    "build:frontend": "bun run --cwd packages/frontend build",
+    "start:frontend": "node init && bun run --cwd packages/frontend dev",
+    "build:frontend": "node init && bun run --cwd packages/frontend build",
     "lint:frontend": "bun run --cwd packages/frontend lint",
     "preview:frontend": "bun run --cwd packages/frontend preview"
   }
