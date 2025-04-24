@@ -4,10 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc && vite build",
     "serve": "vite preview",
-    "start": "vite",
+    "start": "node init && vite",
     "lint": "eslint .",
     "lint:fix": "eslint --fix .",
     "preview": "vite preview",
