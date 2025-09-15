@@ -28,7 +28,6 @@ build/
 *.log
 
 # IDE and Editor files
-.vscode/
 .idea/
 *.swp
 *~
@@ -47,7 +46,6 @@ build/
 Thumbs.db
 
 # VSCode
-.vscode/
 /node_modules/
 /package.json/frontend/dist/
 webflow/frontend/dist/
@@ -57,6 +55,6 @@ webflow/frontend/dist/
 /log.txt
 /sample_test/
 ./webflow/__version__.py
-/.env
 /.env.local
 /webflow/__version__.py
+config.bat
