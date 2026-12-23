@@ -35,7 +35,7 @@ pydantic==2.10.4
     #   logly
 pydantic-core==2.35.1
     # via pydantic
-pygments==2.19.1
+pygments==2.20.0
     # via rich
 pytest==8.3.4
     # via pywebflow (pyproject.toml)
